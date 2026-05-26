@@ -10,8 +10,7 @@ type InputCreateProduct = {
 export default function FormValidationPage() {
     const {
         register,
-        handleSubmit,
-        formState: { errors }
+        handleSubmit
     } = useForm<InputCreateProduct>()
 
     const onSubmit: SubmitHandler<InputCreateProduct> = data => console.log(data)
